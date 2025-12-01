@@ -1,0 +1,99 @@
+    body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #e0e0e0, #f8f8f8);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #9c88ff, #ffb3ba);
+            color: white;
+            padding: 25px;
+            border-radius: 12px 12px 0 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .contact {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.1em;
+            color: #9c88ff;
+        }
+        .sections {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        section {
+            flex: 1;
+            min-width: 300px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #9c88ff;
+            border-bottom: 3px solid #ffb3ba;
+            padding-bottom: 8px;
+            font-size: 1.5em;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            padding: 12px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 5px solid #9c88ff;
+            transition: transform 0.2s, background 0.3s;
+        }
+        li:hover {
+            background: #f0f0f0;
+            transform: translateX(5px);
+        }
+        .job, .education {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        @media (max-width: 600px) {
+            .sections {
+                flex-direction: column;
+            }
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .profile-img {
+                width: 80px;
+                height: 80px;
+            }
+        }
